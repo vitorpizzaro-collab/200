@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Vittor ❤️ Nathalia</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+Feliz Dia das Mulheres
+</header>
+
+<div class="player">
+
+<img src="img/capa.jpg" class="cover">
+
+<div class="music-title">Aliança</div>
+<div class="artist">Dedicado a Nathalia ❤️</div>
+
+<audio id="audio" src="music/alianca.mp3"></audio>
+
+<input type="range" id="progress" class="progress">
+
+<div class="controls">
+<button class="play" onclick="play()">▶</button>
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="img/foto.jpg">
+
+<h2>Vittor e Nathalia</h2>
+
+<p>Nosso tempo juntos</p>
+
+<div class="counter">
+
+<div class="box">
+<h3 id="dias">0</h3>
+<p>Dias</p>
+</div>
+
+<div class="box">
+<h3 id="horas">0</h3>
+<p>Horas</p>
+</div>
+
+<div class="box">
+<h3 id="min">0</h3>
+<p>Min</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="message">
+
+<h2>Mensagem especial</h2>
+
+<button onclick="mostrar()">Mostrar Mensagem</button>
+
+<p id="texto" class="hidden">
+
+Feliz dia das mulheres meu amor ❤️  
+Você é a melhor coisa que aconteceu na minha vida.  
+
+Eu te amo muito.
+
+</p>
+
+</div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Vittor ❤️ Nathalia</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+Feliz Dia das Mulheres
+</header>
+
+<div class="player">
+
+<img src="img/capa.jpg" class="cover">
+
+<div class="music-title">Aliança</div>
+<div class="artist">Dedicado a Nathalia ❤️</div>
+
+<audio id="audio" src="music/alianca.mp3"></audio>
+
+<input type="range" id="progress" class="progress">
+
+<div class="controls">
+<button class="play" onclick="play()">▶</button>
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="img/foto.jpg">
+
+<h2>Vittor e Nathalia</h2>
+
+<p>Nosso tempo juntos</p>
+
+<div class="counter">
+
+<div class="box">
+<h3 id="dias">0</h3>
+<p>Dias</p>
+</div>
+
+<div class="box">
+<h3 id="horas">0</h3>
+<p>Horas</p>
+</div>
+
+<div class="box">
+<h3 id="min">0</h3>
+<p>Min</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="message">
+
+<h2>Mensagem especial</h2>
+
+<button onclick="mostrar()">Mostrar Mensagem</button>
+
+<p id="texto" class="hidden">
+
+Feliz dia das mulheres meu amor ❤️  
+Você é a melhor coisa que aconteceu na minha vida.  
+
+Eu te amo muito.
+
+</p>
+
+</div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
